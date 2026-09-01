@@ -15,8 +15,9 @@ A simple banking project developed as part of the early stage of my programming 
 <br>
 
 [📖 About](#-about-the-project) ·
+[🎯 Purpose](#-project-purpose) ·
 [🛠️ Technologies](#️-technologies) ·
-[📸 Output](#-output) ·
+[🖥️ Output](#️-program-output) ·
 [📂 Structure](#-project-structure) ·
 [🚀 Getting Started](#-getting-started)
 
@@ -48,7 +49,48 @@ This version represents an early step in learning programming fundamentals and b
 
 The main purpose of this project was to practice programming through a small banking-themed application.
 
+The project focuses on implementing basic client-management operations through a simple console-based menu.
+
 More importantly, it represents one of the early practical projects in my journey of learning programming and C++.
+
+---
+
+# ✨ Main Menu
+
+The application provides a simple menu for managing bank clients.
+
+```text
+╔═══════════════════════════════════════════════════╗
+║                                                   ║
+║                  Main Menu Screen                 ║
+║                                                   ║
+╠═══════════════════════════════════════════════════╣
+║                                                   ║
+║    [1]  Show Client List                          ║
+║                                                   ║
+║    [2]  Add New Client                            ║
+║                                                   ║
+║    [3]  Delete Client                             ║
+║                                                   ║
+║    [4]  Update Client Info                        ║
+║                                                   ║
+║    [5]  Find Client                               ║
+║                                                   ║
+║    [6]  Exit                                      ║
+║                                                   ║
+╚═══════════════════════════════════════════════════╝
+```
+
+### Available Operations
+
+| Option | Operation |
+|:--:|:--|
+| `1` | Show Client List |
+| `2` | Add New Client |
+| `3` | Delete Client |
+| `4` | Update Client Information |
+| `5` | Find Client |
+| `6` | Exit |
 
 ---
 
@@ -63,23 +105,30 @@ More importantly, it represents one of the early practical projects in my journe
 
 ---
 
-# 📸 Output
+# 🖥️ Program Output
 
-The following section is reserved for screenshots showing the actual program output.
-
-> 📌 Screenshots will be added here from the program's real output. No simulated or unrelated images are included.
+Instead of using screenshots, the main console interface is represented below as a **console-style preview** based on the application's menu.
 
 <div align="center">
 
-### 🖥️ Program Output
-
-<!-- Add the actual output screenshot here after uploading it to:
-     Screenshots/Output.png
-
-<img src="Screenshots/Output.png" alt="MBank v1.0.0 Output" width="90%">
--->
+### 🏦 MBank Console Interface
 
 </div>
+
+```text
+===========================================
+              Main Menu Screen
+===========================================
+    [1] Show Client List.
+    [2] Add New Client.
+    [3] Delete Client.
+    [4] Update Client Info.
+    [5] Find Client.
+    [6] Exit.
+===========================================
+```
+
+> 💡 **Note:** This preview represents the application's console menu and reflects the structure of the actual program output.
 
 ---
 
@@ -104,10 +153,15 @@ The Visual Studio project is configured as a **Console Application** and include
 
 ## Prerequisites
 
-- Windows
-- Visual Studio with C++ development tools
+Before running the project, make sure you have:
 
-## Open the Project
+- Windows
+- Visual Studio
+- C++ development tools installed in Visual Studio
+
+---
+
+## 1️⃣ Open the Project
 
 Open the solution:
 
@@ -117,7 +171,41 @@ ConsoleApplication3.sln
 
 with Visual Studio.
 
-Then build and run the project using the desired configuration.
+---
+
+## 2️⃣ Select the Configuration
+
+Choose the desired configuration:
+
+```text
+Debug
+```
+
+or
+
+```text
+Release
+```
+
+and select the appropriate platform:
+
+```text
+Win32
+```
+
+or
+
+```text
+x64
+```
+
+---
+
+## 3️⃣ Build & Run
+
+Build the solution and run the application.
+
+The console window will display the **MBank Main Menu**, allowing you to select the available client-management operations.
 
 ---
 
@@ -136,6 +224,18 @@ It represents an early stage of my programming journey and my initial practical 
 This project is important to me not because of its size, but because it represents one of the early steps in my journey of learning programming.
 
 It was an opportunity to move from learning programming concepts to actually building and running a complete project.
+
+The project helped me practice:
+
+- C++ fundamentals
+- Console applications
+- Functions
+- Conditional statements
+- Loops
+- User input and output
+- Menu-driven program design
+- Basic client-management operations
+- Visual Studio project management
 
 From this starting point, I continued developing my programming skills and working on larger and more structured projects.
 
